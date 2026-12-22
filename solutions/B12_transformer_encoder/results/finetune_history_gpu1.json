@@ -1,0 +1,47 @@
+{
+ "config": {
+  "subset": 120000,
+  "epochs": 4,
+  "batch_size": 128,
+  "lr": 5e-05,
+  "threads": 4,
+  "seed": 42,
+  "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_v2\\transformer_encoder.pth",
+  "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_gpu1",
+  "device": "cuda",
+  "weight_decay": 0.0001,
+  "dropout": 0.1
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.23455181399186453,
+   "train_acc": 92.07583333333334,
+   "test_acc": 92.5,
+   "seconds": 22.592027187347412
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.23290254576206207,
+   "train_acc": 92.0825,
+   "test_acc": 92.9,
+   "seconds": 22.209407567977905
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.22974943749109905,
+   "train_acc": 92.1775,
+   "test_acc": 93.2,
+   "seconds": 22.246213674545288
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.22749326241016388,
+   "train_acc": 92.24083333333333,
+   "test_acc": 93.0,
+   "seconds": 22.19121241569519
+  }
+ ],
+ "subset_size": 120000,
+ "vocab_size": 42254
+}

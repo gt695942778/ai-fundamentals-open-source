@@ -1,0 +1,16 @@
+﻿metric,value
+test_accuracy,0.1031
+val_accuracy,0.098
+train_accuracy,0.9791
+parameters,23063
+inference_ms_per_forward,9.6107
+final_loss,0.1407
+min_loss,0.1395
+pass_threshold_75,False
+good_threshold_85,False
+num_nodes,2708
+num_features,1433
+num_classes,7
+train_nodes,1624
+val_nodes,541
+test_nodes,543

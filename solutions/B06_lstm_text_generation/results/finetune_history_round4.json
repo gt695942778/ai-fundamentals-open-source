@@ -1,0 +1,67 @@
+{
+ "args": {
+  "epochs": 5,
+  "lr": 0.0001,
+  "dropout": 0.15,
+  "threads": 8,
+  "wd": 0.0001,
+  "label_smoothing": 0.0,
+  "out": "lstm_finetuned_r4.pth",
+  "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r3.pth",
+  "history": "finetune_history_r4.json"
+ },
+ "initial_val_ce": 1.4064196370745237,
+ "best_val_ce": 1.3966196183782529,
+ "history": [
+  {
+   "epoch": 0,
+   "val_ce": 1.4064196370745237,
+   "val_ppl": 4.0813166189177315
+  },
+  {
+   "epoch": 1,
+   "train_loss": 1.4055698368096852,
+   "train_acc": 57.02679291889667,
+   "val_ce": 1.4012033932824117,
+   "val_ppl": 4.060082904701648,
+   "val_acc": 57.50985130111524,
+   "seconds": 265.6854786872864
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.401270358875584,
+   "train_acc": 57.12245368464389,
+   "val_ce": 1.399264203357342,
+   "val_ppl": 4.052217261790514,
+   "val_acc": 57.545130111524166,
+   "seconds": 274.64972710609436
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.3983033744294537,
+   "train_acc": 57.19466858789625,
+   "val_ce": 1.3975672578379124,
+   "val_ppl": 4.0453467009967605,
+   "val_acc": 57.56,
+   "seconds": 271.6046636104584
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.3953811542229084,
+   "train_acc": 57.26192671881433,
+   "val_ce": 1.3968833574146142,
+   "val_ppl": 4.042581032504284,
+   "val_acc": 57.58152416356877,
+   "seconds": 93.06522369384766
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.392846289690064,
+   "train_acc": 57.32531082750103,
+   "val_ce": 1.3966196183782529,
+   "val_ppl": 4.04151498666349,
+   "val_acc": 57.591412639405206,
+   "seconds": 120.65347146987915
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "args": {
+  "max_train_samples": 16000,
+  "test_size": 1000,
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 1e-05,
+  "seed": 42,
+  "threads": 4,
+  "device": "cuda",
+  "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B17\\results\\bert_classifier.pth",
+  "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_gpu1"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.20972069489210843,
+   "local_test_acc": 88.1,
+   "seconds": 323.77337719999923
+  },
+  {
+   "epoch": 2,
+   "loss": 0.14521063663624226,
+   "local_test_acc": 91.2,
+   "seconds": 199.1856528999997
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "model": "LeNet",
+    "test_accuracy": 98.8,
+    "parameters": 61706,
+    "ms_per_sample": 0.04874049999853014,
+    "efficiency_index": 32850.31737394155
+  },
+  {
+    "model": "AlexNetMini",
+    "test_accuracy": 99.3,
+    "parameters": 422538,
+    "ms_per_sample": 0.1970309999996971,
+    "efficiency_index": 1192.7485976551825
+  },
+  {
+    "model": "VGGNetMini",
+    "test_accuracy": 99.4,
+    "parameters": 584170,
+    "ms_per_sample": 0.3483310000010533,
+    "efficiency_index": 488.48924659137384
+  }
+]

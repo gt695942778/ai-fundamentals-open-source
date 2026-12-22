@@ -1,0 +1,12 @@
+﻿metric,value
+avg_eval_reward,500.0
+max_eval_reward,500.0
+min_eval_reward,500.0
+success_ratio_pct,100.0
+eval_episodes,100
+validation_episodes,20
+best_validation_mean_reward,500.0
+best_validation_episode,220
+parameters,17410
+learned_effective_policy,True
+good_control,True

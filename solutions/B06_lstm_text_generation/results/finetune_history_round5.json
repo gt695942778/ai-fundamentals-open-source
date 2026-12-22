@@ -1,0 +1,31 @@
+{
+ "args": {
+  "epochs": 12,
+  "lr": 8e-05,
+  "dropout": 0.12,
+  "threads": 4,
+  "wd": 0.0001,
+  "label_smoothing": 0.0,
+  "out": "lstm_finetuned_r5.pth",
+  "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r4.pth",
+  "history": "finetune_history_r5.json"
+ },
+ "initial_val_ce": 1.3966196183782529,
+ "best_val_ce": 1.3942288627766322,
+ "history": [
+  {
+   "epoch": 0,
+   "val_ce": 1.3966196183782529,
+   "val_ppl": 4.04151498666349
+  },
+  {
+   "epoch": 1,
+   "train_loss": 1.3630854470291074,
+   "train_acc": 58.10358172087279,
+   "val_ce": 1.3942288627766322,
+   "val_ppl": 4.031864252939679,
+   "val_acc": 57.64182156133829,
+   "seconds": 702.3723363876343
+  }
+ ]
+}

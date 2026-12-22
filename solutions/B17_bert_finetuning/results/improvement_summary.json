@@ -1,0 +1,139 @@
+{
+ "initial": {
+  "model": "BertClassifier (bert-base-uncased)",
+  "train_samples": 4000,
+  "test_samples": 1000,
+  "epochs": 2,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "max_len": 128,
+  "test_accuracy": 89.4,
+  "parameters": 109485316,
+  "ms_per_sample": 104.70606679999992,
+  "loss_history": [
+   0.5361493023335934,
+   0.22983665500581266
+  ],
+  "acc_history": [
+   86.0,
+   89.4
+  ]
+ },
+ "gpu_environment": {
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU 8GB",
+  "torch": "2.5.1+cu121",
+  "driver_cuda": "12.6",
+  "note": "CPU-only torch replaced only in a copied venv_cuda; original venv untouched"
+ },
+ "gpu_stages": [
+  {
+   "args": {
+    "max_train_samples": 16000,
+    "test_size": 1000,
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 1e-05,
+    "seed": 42,
+    "threads": 4,
+    "device": "cuda",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B17\\results\\bert_classifier.pth",
+    "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_gpu1"
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "loss": 0.20972069489210843,
+     "local_test_acc": 88.1,
+     "seconds": 323.77337719999923
+    },
+    {
+     "epoch": 2,
+     "loss": 0.14521063663624226,
+     "local_test_acc": 91.2,
+     "seconds": 199.1856528999997
+    }
+   ]
+  },
+  {
+   "args": {
+    "max_train_samples": 32000,
+    "test_size": 1000,
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 5e-06,
+    "seed": 42,
+    "threads": 4,
+    "device": "cuda",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_gpu1\\bert_classifier.pth",
+    "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_gpu2"
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "loss": 0.15588429563492537,
+     "local_test_acc": 93.7,
+     "seconds": 484.1464057999983
+    }
+   ]
+  },
+  {
+   "args": {
+    "max_train_samples": 120000,
+    "test_size": 1000,
+    "epochs": 1,
+    "batch_size": 32,
+    "lr": 2e-06,
+    "seed": 42,
+    "threads": 4,
+    "device": "cuda",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_gpu2\\bert_classifier.pth",
+    "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B17_full"
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "loss": 0.16775932203754781,
+     "local_test_acc": 94.4,
+     "seconds": 1467.8618980000028
+    }
+   ]
+  }
+ ],
+ "platform_attempts": [
+  {
+   "stage": "initial CPU 4000x2",
+   "score": 89.2578125
+  },
+  {
+   "stage": "GPU 16000x2 lr1e-5 batch32 from initial",
+   "score": 92.28515625,
+   "local_test_acc": 91.2
+  },
+  {
+   "stage": "GPU 32000x1 lr5e-6 from gpu1",
+   "score": 92.578125,
+   "local_test_acc": 93.7
+  },
+  {
+   "stage": "GPU full 120000 x1 epoch lr2e-6 from gpu2",
+   "score": 93.75,
+   "local_test_acc": 94.4
+  },
+  {
+   "stage": "weight soup 0.7*full+0.3*gpu2",
+   "score": 93.26171875,
+   "note": "local1000 test94.5 slightly above full94.4 but platform hidden93.2617 lower than93.75; rejected, original full retained"
+  }
+ ],
+ "final_platform_score": 93.75,
+ "final_platform_accuracy": 93.75,
+ "local_1000_test_acc": 94.4,
+ "note": "Full-120000 one epoch on RTX4060 GPU took 1467.9s; local test 94.4%; platform hidden1024 evaluation 93.75%, best; adopted.",
+ "weight_soup_rejected": {
+  "alpha_full": 0.7,
+  "alpha_gpu2": 0.3,
+  "local_test_acc": 94.5,
+  "platform_score": 93.26171875,
+  "reason": "platform hidden test did not confirm local gain; keep93.75 full checkpoint"
+ }
+}

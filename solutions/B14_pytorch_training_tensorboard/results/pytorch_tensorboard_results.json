@@ -1,0 +1,38 @@
+{
+  "model": "CNN",
+  "train_size": 60000,
+  "test_size": 10000,
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.001,
+  "test_accuracy": 99.9,
+  "parameters": 206922,
+  "ms_per_sample": 0.040331500000320375,
+  "tensorboard_log_dir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B14\\runs\\mnist_tensorboard",
+  "tensorboard_events_files": 1,
+  "tensorboard_log_complete": true,
+  "loss_history": [
+    0.16778204680681227,
+    0.05075184608759979,
+    0.03452641184758395,
+    0.025518019148241727,
+    0.020113713883903497,
+    0.016841419416565136,
+    0.012472089871329566,
+    0.010779751375796816,
+    0.010217852027993649,
+    0.006688172767195162
+  ],
+  "acc_history": [
+    98.5,
+    99.1,
+    99.8,
+    99.6,
+    99.7,
+    99.8,
+    99.8,
+    100.0,
+    99.8,
+    99.9
+  ]
+}

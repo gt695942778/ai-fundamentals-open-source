@@ -1,0 +1,206 @@
+{
+  "experiment": "DQN CartPole (improved)",
+  "config": {
+    "env_name": "CartPole-v1",
+    "episodes_configured": 800,
+    "episodes_run_before_early_stop": 340,
+    "batch_size": 64,
+    "gamma": 0.99,
+    "lr": 0.001,
+    "memory_size": 10000,
+    "target_update": 10,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay": 500,
+    "validation_every": 20,
+    "val_episodes": 20,
+    "selected_episode": 220,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "metrics": {
+    "avg_eval_reward": 500.0,
+    "max_eval_reward": 500.0,
+    "min_eval_reward": 500.0,
+    "success_ratio_pct": 100.0,
+    "eval_episodes": 100,
+    "validation_episodes": 20,
+    "best_validation_mean_reward": 500.0,
+    "best_validation_episode": 220,
+    "parameters": 17410,
+    "learned_effective_policy": true,
+    "good_control": true
+  },
+  "eval_rewards": [
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0,
+    500.0
+  ],
+  "validation_history": [
+    {
+      "episode": 20,
+      "mean_reward": 9.3
+    },
+    {
+      "episode": 40,
+      "mean_reward": 174.1
+    },
+    {
+      "episode": 60,
+      "mean_reward": 188.8
+    },
+    {
+      "episode": 80,
+      "mean_reward": 132.8
+    },
+    {
+      "episode": 100,
+      "mean_reward": 196.7
+    },
+    {
+      "episode": 120,
+      "mean_reward": 144.3
+    },
+    {
+      "episode": 140,
+      "mean_reward": 371.4
+    },
+    {
+      "episode": 160,
+      "mean_reward": 165.4
+    },
+    {
+      "episode": 180,
+      "mean_reward": 188.4
+    },
+    {
+      "episode": 200,
+      "mean_reward": 78.9
+    },
+    {
+      "episode": 220,
+      "mean_reward": 500.0
+    },
+    {
+      "episode": 240,
+      "mean_reward": 292.4
+    },
+    {
+      "episode": 260,
+      "mean_reward": 153.4
+    },
+    {
+      "episode": 280,
+      "mean_reward": 202.3
+    },
+    {
+      "episode": 300,
+      "mean_reward": 375.4
+    },
+    {
+      "episode": 320,
+      "mean_reward": 280.8
+    },
+    {
+      "episode": 340,
+      "mean_reward": 314.2
+    }
+  ]
+}

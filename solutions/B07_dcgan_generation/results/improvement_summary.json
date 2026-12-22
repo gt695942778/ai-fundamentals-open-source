@@ -1,0 +1,300 @@
+{
+ "dataset": "full local dcgan_train.npz: 60,000 MNIST images; batch128; seed42; no external generated images",
+ "initial": {
+  "epochs": 8,
+  "lr": 0.0002,
+  "g_loss_per_epoch": [
+   1.063,
+   0.9205,
+   0.9217,
+   0.9099,
+   0.8886,
+   0.8761,
+   0.8647,
+   0.8513
+  ],
+  "d_loss_per_epoch": [
+   1.1343,
+   1.2294,
+   1.2447,
+   1.2664,
+   1.2822,
+   1.2947,
+   1.3037,
+   1.3146
+  ]
+ },
+ "refinement_rounds": [
+  {
+   "round": 2,
+   "args": {
+    "epochs": 8,
+    "lr": 0.0001,
+    "threads": 4,
+    "seed": 42,
+    "src": "E:\\deepseekworks\\rengongzhinengjichu\\work\\backups\\B07_v1_results",
+    "outdir": "results_v2",
+    "tag": "v2"
+   },
+   "g_loss_per_epoch": [
+    0.8096735172434402,
+    0.8059870879024839,
+    0.8019301390597052,
+    0.7995535601685042,
+    0.7956153223001118,
+    0.7927746540193619,
+    0.789367250287965,
+    0.78489054316905
+   ],
+   "d_loss_per_epoch": [
+    1.3038577520008534,
+    1.312005188673544,
+    1.318830818255573,
+    1.3259274008940023,
+    1.3282161783307855,
+    1.3329382412977564,
+    1.3376115301270475,
+    1.3412628000987363
+   ]
+  },
+  {
+   "round": 3,
+   "args": {
+    "epochs": 6,
+    "lr": 8e-05,
+    "threads": 4,
+    "seed": 42,
+    "src": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B07\\results_v2",
+    "outdir": "results_v3",
+    "tag": "v3"
+   },
+   "g_loss_per_epoch": [
+    0.7762990949758842,
+    0.7741171791355239,
+    0.7712345555392918,
+    0.7704583542433374,
+    0.7694224910949593,
+    0.7678217795103598
+   ],
+   "d_loss_per_epoch": [
+    1.3388837509826301,
+    1.341440281888315,
+    1.3442169626130225,
+    1.3474516805046912,
+    1.3477907501049895,
+    1.3500604563430427
+   ]
+  },
+  {
+   "round": 4,
+   "args": {
+    "epochs": 12,
+    "lr": 4e-05,
+    "threads": 8,
+    "seed": 42,
+    "src": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B07\\results_v3",
+    "outdir": "results_v4",
+    "tag": "v4"
+   },
+   "g_loss_per_epoch": [
+    0.7488209596320764,
+    0.7468696128584937,
+    0.7435288330130994,
+    0.7412050611683046,
+    0.7384458942962354,
+    0.7357078812269768,
+    0.746631192500149,
+    0.7462270071765761,
+    0.751378704871196,
+    0.7516540300363163,
+    0.7513519442920238,
+    0.7509628775785727
+   ],
+   "d_loss_per_epoch": [
+    1.3468357446605463,
+    1.348895256199054,
+    1.3542010110578557,
+    1.3583370309902916,
+    1.3617991020938736,
+    1.3661289276090511,
+    1.3479891791780874,
+    1.3498127961209587,
+    1.3428149027610892,
+    1.3431007503700663,
+    1.3437704196108429,
+    1.3448530250012494
+   ]
+  },
+  {
+   "round": 5,
+   "args": {
+    "epochs": 12,
+    "lr": 2.5e-05,
+    "threads": 8,
+    "seed": 42,
+    "src": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B07\\results_v4",
+    "outdir": "results_v5",
+    "tag": "v5"
+   },
+   "g_loss_per_epoch": [
+    0.7378789683394849,
+    0.7363132328621106,
+    0.7344052138359054,
+    0.7328064547164608,
+    0.7316539848028724,
+    0.730142738392104,
+    0.7321169291223798,
+    0.7325655557453505,
+    0.7345071854367693,
+    0.7342444795535318,
+    0.7338975376920152,
+    0.7330812650448733
+   ],
+   "d_loss_per_epoch": [
+    1.35301003679792,
+    1.3542655177716254,
+    1.3577270045209286,
+    1.3601383263114164,
+    1.3615090951228193,
+    1.3643100642954618,
+    1.3608104880176373,
+    1.3596425351303523,
+    1.3567981742846686,
+    1.3575965466021476,
+    1.3578583464693668,
+    1.3592910047278983
+   ]
+  }
+ ],
+ "final_local": {
+  "total_epochs": 50,
+  "final_g_loss": 0.7256,
+  "final_d_loss": 1.3668,
+  "selected_epoch": 50
+ },
+ "platform_attempts": [
+  {
+   "version": "initial 8 epochs",
+   "score": 46.70818
+  },
+  {
+   "version": "round2 +8 lr1e-4 (16 total)",
+   "score": 48.83558332920074
+  },
+  {
+   "version": "round3 +6 lr8e-5 (22 total)",
+   "score": 51.29776358604431
+  },
+  {
+   "version": "round4 +12 lr4e-5 (34 total)",
+   "score": 54.58404183387756
+  },
+  {
+   "version": "round5 +12 lr2.5e-5 (46 total, final)",
+   "score": 55.65485596656799
+  },
+  {
+   "version": "round6 +8 lr1.5e-5 (54 total)",
+   "score": 54.7095388174057,
+   "note": "rejected lower"
+  },
+  {
+   "version": "final weight soup (G avg v5+e1..e4, D avg v5+e3..e5)",
+   "score": 56.36228561401367
+  }
+ ],
+ "platform_final_metrics": {
+  "teacher_D_confidence_on_student_samples": 0.5503,
+  "student_D_balanced_accuracy": 0.7051,
+  "diversity_proxy": 0.3849
+ },
+ "note": "Round6 additional 8 epochs lr1.5e-5 reached 54.7095, below round5 55.6549; round5 retained as final.",
+ "extended_long_branch": {
+  "start_from": "round5 (46 epochs)",
+  "lr": 2e-05,
+  "snapshots_evaluated": {
+   "epoch4": {
+    "score": 55.66623151302338,
+    "teacher_D_confidence": 0.5479,
+    "student_D_balanced_accuracy": 0.6855,
+    "diversity_proxy": 0.3852,
+    "g_loss": 0.7256,
+    "d_loss": 1.3668
+   },
+   "epoch8": {
+    "score": 54.72575843334197,
+    "teacher_D_confidence": 0.5457,
+    "student_D_balanced_accuracy": 0.6582,
+    "diversity_proxy": 0.3846,
+    "g_loss": 0.7246,
+    "d_loss": 1.3678
+   }
+  },
+  "training_log": [
+   {
+    "epoch": 1,
+    "g_loss": 0.7291,
+    "d_loss": 1.3615
+   },
+   {
+    "epoch": 2,
+    "g_loss": 0.7283,
+    "d_loss": 1.3623
+   },
+   {
+    "epoch": 3,
+    "g_loss": 0.7272,
+    "d_loss": 1.3647
+   },
+   {
+    "epoch": 4,
+    "g_loss": 0.7256,
+    "d_loss": 1.3668
+   },
+   {
+    "epoch": 5,
+    "g_loss": 0.7245,
+    "d_loss": 1.3683
+   },
+   {
+    "epoch": 6,
+    "g_loss": 0.7237,
+    "d_loss": 1.3703
+   },
+   {
+    "epoch": 7,
+    "g_loss": 0.7243,
+    "d_loss": 1.3686
+   },
+   {
+    "epoch": 8,
+    "g_loss": 0.7246,
+    "d_loss": 1.3678
+   },
+   {
+    "epoch": 9,
+    "g_loss": 0.726,
+    "d_loss": 1.3658
+   },
+   {
+    "epoch": 10,
+    "g_loss": 0.7255,
+    "d_loss": 1.3664
+   }
+  ],
+  "stopped_after_epoch": 10,
+  "note": "Epoch4 is marginal new best (+0.0114 over round5); epoch8 regressed to 54.7258. Further training oscillated without meaningful gain, so stopped and kept epoch4 snapshot."
+ },
+ "final_score": 56.36228561401367,
+ "weight_soup_final": {
+  "generator": "uniform average of raw weights from round5 final (46 epochs) and long-branch epoch snapshots 1,2,3,4 (5 models)",
+  "discriminator": "uniform average of raw weights from round5 final and branch snapshots 3,4,5 (4 models)",
+  "platform_score": 56.36228561401367,
+  "metrics": {
+   "teacher_D_confidence_on_student_samples": 0.5503,
+   "student_D_balanced_accuracy": 0.7051,
+   "diversity_proxy": 0.3849
+  },
+  "why": "SWA/model soup on checkpoints along same training trajectory reduces variance; G averaging improves teacher confidence from0.5479 to0.5503, D averaging raises student D balanced accuracy from0.6855 to0.7051; diversity stays0.3849. Individual branch epoch4 best55.6662; soup56.3623 (+0.6961). Other tested G soups/D ratios not higher; best kept."
+ }
+}

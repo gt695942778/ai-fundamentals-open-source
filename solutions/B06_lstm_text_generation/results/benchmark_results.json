@@ -1,0 +1,33 @@
+{
+  "model": "LSTMTextGenerator",
+  "vocab_size": 62,
+  "train_loss_per_epoch": [
+    1.5963,
+    1.2776,
+    1.1833,
+    1.1273,
+    1.0937,
+    1.0727,
+    1.0584,
+    1.048,
+    1.0399,
+    1.0338
+  ],
+  "val_cross_entropy": 1.7738,
+  "val_perplexity": 5.89,
+  "parameters": 111294,
+  "ms_per_char": 2.2494,
+  "generation_temperature": 0.8,
+  "generated_text": "ROMEO:\nO, how I am the part now.\nIf thou dost long pryself.\n\nCORIOLANUS:\nWell, and did restruction.\nI will not speak. What oppon the bosom.\n\nCOMINIUS:\nHe hath quicklies, he's a spotteriers;\nAnd be as to deal",
+  "config": {
+    "seed": 42,
+    "epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seq_length": 100,
+    "embed_size": 64,
+    "hidden_size": 128,
+    "corpus_chars": 300000,
+    "train_ratio": 0.9
+  }
+}

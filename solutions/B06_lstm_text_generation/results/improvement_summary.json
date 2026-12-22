@@ -1,0 +1,608 @@
+{
+ "initial": {
+  "train_epochs": 10,
+  "train_loss_last": 1.0338,
+  "local_val_ce": 1.773820859320545,
+  "platform_next_token_accuracy": 51.6656,
+  "platform_cross_entropy": 1.83273,
+  "platform_perplexity": 6.2509
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "args": {
+    "epochs": 8,
+    "lr": 0.0003,
+    "dropout": 0.3,
+    "threads": 8,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "out": "lstm_finetuned.pth"
+   },
+   "initial_val_ce": 1.773820859320545,
+   "best_val_ce": 1.4723684334340148,
+   "history": [
+    {
+     "epoch": 0,
+     "val_ce": 1.773820859320545,
+     "val_ppl": 5.8933279749942695
+    },
+    {
+     "epoch": 1,
+     "train_loss": 3.029801706672942,
+     "train_acc": 33.64807739810622,
+     "val_ce": 1.7645890963529565,
+     "val_ppl": 5.839172527782866,
+     "val_acc": 48.263197026022304,
+     "seconds": 172.7874653339386
+    },
+    {
+     "epoch": 2,
+     "train_loss": 1.975516664152432,
+     "train_acc": 42.994475092630715,
+     "val_ce": 1.6492168557773292,
+     "val_ppl": 5.202903607352967,
+     "val_acc": 51.047546468401485,
+     "seconds": 217.92257618904114
+    },
+    {
+     "epoch": 3,
+     "train_loss": 1.815519326760868,
+     "train_acc": 46.74904487443392,
+     "val_ce": 1.5848401483358503,
+     "val_ppl": 4.878511478001863,
+     "val_acc": 52.58814126394052,
+     "seconds": 198.03320002555847
+    },
+    {
+     "epoch": 4,
+     "train_loss": 1.7421714853131265,
+     "train_acc": 48.570798682585426,
+     "val_ce": 1.544562888174518,
+     "val_ppl": 4.685922906978816,
+     "val_acc": 53.631933085501856,
+     "seconds": 199.715567111969
+    },
+    {
+     "epoch": 5,
+     "train_loss": 1.6966862786792836,
+     "train_acc": 49.73270481679704,
+     "val_ce": 1.517702291563807,
+     "val_ppl": 4.5617316149496805,
+     "val_acc": 54.38780669144981,
+     "seconds": 163.24050450325012
+    },
+    {
+     "epoch": 6,
+     "train_loss": 1.6650442378478758,
+     "train_acc": 50.55248250308769,
+     "val_ce": 1.4991052879588755,
+     "val_ppl": 4.477681042445038,
+     "val_acc": 54.90260223048327,
+     "seconds": 124.12890458106995
+    },
+    {
+     "epoch": 7,
+     "train_loss": 1.641555518695679,
+     "train_acc": 51.15391930835735,
+     "val_ce": 1.4843931349289905,
+     "val_ppl": 4.412286937298657,
+     "val_acc": 55.26420074349442,
+     "seconds": 123.32935380935669
+    },
+    {
+     "epoch": 8,
+     "train_loss": 1.6231371006429711,
+     "train_acc": 51.639732400164675,
+     "val_ce": 1.4723684334340148,
+     "val_ppl": 4.359548223086446,
+     "val_acc": 55.58814126394052,
+     "seconds": 156.8188178539276
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "args": {
+    "epochs": 6,
+    "lr": 0.0002,
+    "dropout": 0.3,
+    "threads": 8,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "out": "lstm_finetuned_r2.pth",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned.pth",
+    "history": "finetune_history_r2.json"
+   },
+   "initial_val_ce": 1.4723684334340148,
+   "best_val_ce": 1.4427075821546818,
+   "history": [
+    {
+     "epoch": 0,
+     "val_ce": 1.4723684334340148,
+     "val_ppl": 4.359548223086446
+    },
+    {
+     "epoch": 1,
+     "train_loss": 1.6099749127549368,
+     "train_acc": 51.96733223548785,
+     "val_ce": 1.4649765392657992,
+     "val_ppl": 4.327441714150013,
+     "val_acc": 55.722676579925654,
+     "seconds": 115.93691420555115
+    },
+    {
+     "epoch": 2,
+     "train_loss": 1.60096841315273,
+     "train_acc": 52.18445862494854,
+     "val_ce": 1.4597954415587244,
+     "val_ppl": 4.3050787980593705,
+     "val_acc": 55.981486988847585,
+     "seconds": 95.85112166404724
+    },
+    {
+     "epoch": 3,
+     "train_loss": 1.5930182200098488,
+     "train_acc": 52.38759160148209,
+     "val_ce": 1.4539205670778637,
+     "val_ppl": 4.279861148284559,
+     "val_acc": 56.08096654275093,
+     "seconds": 150.55311560630798
+    },
+    {
+     "epoch": 4,
+     "train_loss": 1.5861079222795746,
+     "train_acc": 52.556636475916015,
+     "val_ce": 1.4494148904906772,
+     "val_ppl": 4.26062085592967,
+     "val_acc": 56.16925650557621,
+     "seconds": 150.2438941001892
+    },
+    {
+     "epoch": 5,
+     "train_loss": 1.5795756585846323,
+     "train_acc": 52.72795800741046,
+     "val_ce": 1.4465063563690752,
+     "val_ppl": 4.248246698843381,
+     "val_acc": 56.29278810408922,
+     "seconds": 145.06797313690186
+    },
+    {
+     "epoch": 6,
+     "train_loss": 1.5735418863912922,
+     "train_acc": 52.86941539728283,
+     "val_ce": 1.4427075821546818,
+     "val_ppl": 4.232139182606307,
+     "val_acc": 56.49468401486989,
+     "seconds": 153.3268268108368
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "args": {
+    "epochs": 6,
+    "lr": 0.00015,
+    "dropout": 0.2,
+    "threads": 8,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "out": "lstm_finetuned_r3.pth",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r2.pth",
+    "history": "finetune_history_r3.json"
+   },
+   "initial_val_ce": 1.4427075821546818,
+   "best_val_ce": 1.4064196370745237,
+   "history": [
+    {
+     "epoch": 0,
+     "val_ce": 1.4427075821546818,
+     "val_ppl": 4.232139182606307
+    },
+    {
+     "epoch": 1,
+     "train_loss": 1.479208300022394,
+     "train_acc": 55.210592836558256,
+     "val_ce": 1.4227049065912523,
+     "val_ppl": 4.148326112915749,
+     "val_acc": 56.83624535315985,
+     "seconds": 274.68468594551086
+    },
+    {
+     "epoch": 2,
+     "train_loss": 1.4705376716875254,
+     "train_acc": 55.3987484561548,
+     "val_ce": 1.4174211732545308,
+     "val_ppl": 4.126465268237178,
+     "val_acc": 56.97665427509294,
+     "seconds": 612.116464138031
+    },
+    {
+     "epoch": 3,
+     "train_loss": 1.4651806736777673,
+     "train_acc": 55.51617949773569,
+     "val_ce": 1.4133798298094795,
+     "val_ppl": 4.109822457183329,
+     "val_acc": 57.05542750929368,
+     "seconds": 486.39134097099304
+    },
+    {
+     "epoch": 4,
+     "train_loss": 1.460464414653095,
+     "train_acc": 55.626253602305475,
+     "val_ce": 1.4106679487831086,
+     "val_ppl": 4.0986922064191385,
+     "val_acc": 57.09769516728625,
+     "seconds": 242.67714715003967
+    },
+    {
+     "epoch": 5,
+     "train_loss": 1.4565085296014446,
+     "train_acc": 55.728962536023054,
+     "val_ce": 1.4089528073449118,
+     "val_ppl": 4.091668394710587,
+     "val_acc": 57.20104089219331,
+     "seconds": 122.64218926429749
+    },
+    {
+     "epoch": 6,
+     "train_loss": 1.4527841833816628,
+     "train_acc": 55.82509674763277,
+     "val_ce": 1.4064196370745237,
+     "val_ppl": 4.0813166189177315,
+     "val_acc": 57.293791821561335,
+     "seconds": 229.8438684940338
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "args": {
+    "epochs": 5,
+    "lr": 0.0001,
+    "dropout": 0.15,
+    "threads": 8,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "out": "lstm_finetuned_r4.pth",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r3.pth",
+    "history": "finetune_history_r4.json"
+   },
+   "initial_val_ce": 1.4064196370745237,
+   "best_val_ce": 1.3966196183782529,
+   "history": [
+    {
+     "epoch": 0,
+     "val_ce": 1.4064196370745237,
+     "val_ppl": 4.0813166189177315
+    },
+    {
+     "epoch": 1,
+     "train_loss": 1.4055698368096852,
+     "train_acc": 57.02679291889667,
+     "val_ce": 1.4012033932824117,
+     "val_ppl": 4.060082904701648,
+     "val_acc": 57.50985130111524,
+     "seconds": 265.6854786872864
+    },
+    {
+     "epoch": 2,
+     "train_loss": 1.401270358875584,
+     "train_acc": 57.12245368464389,
+     "val_ce": 1.399264203357342,
+     "val_ppl": 4.052217261790514,
+     "val_acc": 57.545130111524166,
+     "seconds": 274.64972710609436
+    },
+    {
+     "epoch": 3,
+     "train_loss": 1.3983033744294537,
+     "train_acc": 57.19466858789625,
+     "val_ce": 1.3975672578379124,
+     "val_ppl": 4.0453467009967605,
+     "val_acc": 57.56,
+     "seconds": 271.6046636104584
+    },
+    {
+     "epoch": 4,
+     "train_loss": 1.3953811542229084,
+     "train_acc": 57.26192671881433,
+     "val_ce": 1.3968833574146142,
+     "val_ppl": 4.042581032504284,
+     "val_acc": 57.58152416356877,
+     "seconds": 93.06522369384766
+    },
+    {
+     "epoch": 5,
+     "train_loss": 1.392846289690064,
+     "train_acc": 57.32531082750103,
+     "val_ce": 1.3966196183782529,
+     "val_ppl": 4.04151498666349,
+     "val_acc": 57.591412639405206,
+     "seconds": 120.65347146987915
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "args": {
+    "epochs": 12,
+    "lr": 8e-05,
+    "dropout": 0.12,
+    "threads": 4,
+    "wd": 0.0001,
+    "label_smoothing": 0.0,
+    "out": "lstm_finetuned_r5.pth",
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r4.pth",
+    "history": "finetune_history_r5.json"
+   },
+   "initial_val_ce": 1.3966196183782529,
+   "best_val_ce": 1.3942288627766322,
+   "history": [
+    {
+     "epoch": 0,
+     "val_ce": 1.3966196183782529,
+     "val_ppl": 4.04151498666349
+    },
+    {
+     "epoch": 1,
+     "train_loss": 1.3630854470291074,
+     "train_acc": 58.10358172087279,
+     "val_ce": 1.3942288627766322,
+     "val_ppl": 4.031864252939679,
+     "val_acc": 57.64182156133829,
+     "seconds": 702.3723363876343
+    }
+   ]
+  }
+ ],
+ "final": {
+  "local_val_ce": 1.3898503767389347,
+  "local_val_ppl": 4.03186153959677,
+  "local_val_accuracy": 57.95,
+  "platform_next_token_accuracy": 56.58528428093646,
+  "platform_cross_entropy": 1.44022,
+  "platform_perplexity": 4.2216
+ },
+ "platform_attempts": [
+  51.66555183946488,
+  54.19732441471572,
+  55.03010033444816,
+  55.45484949832776,
+  55.65551839464883,
+  55.83277591973244,
+  55.95652173913044,
+  56.06354515050167,
+  56.22408026755853,
+  56.32107023411371,
+  56.38461538461539,
+  56.58528428093646,
+  56.57859531772575
+ ],
+ "method": "Keep original state_dict-compatible LSTM; add nn.Dropout on embedding output and LSTM sequence output (no parameters). Progressive AdamW continuation with decreasing lr/dropout, checkpoint each epoch by best local validation CE. Final round4: dropout0.15, lr1e-4, wd1e-4, 5 epochs. Round5 extended training: dropout0.12, lr8e-5, wd1e-4; stopped after epoch1 because platform gain was only +0.0635 and each remaining epoch cost ~700s under contention.",
+ "gpu_round6": {
+  "args": {
+   "epochs": 20,
+   "lr": 0.0002,
+   "dropout": 0.2,
+   "threads": 4,
+   "wd": 0.0001,
+   "label_smoothing": 0.0,
+   "out": "lstm_finetuned_gpu1.pth",
+   "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B06\\results\\lstm_finetuned_r5.pth",
+   "history": "gpu_history1.json",
+   "device": "cuda"
+  },
+  "initial_val_ce": 1.394228189801638,
+  "best_val_ce": 1.3898503767389347,
+  "history": [
+   {
+    "epoch": 0,
+    "val_ce": 1.394228189801638,
+    "val_ppl": 4.03186153959677
+   },
+   {
+    "epoch": 1,
+    "train_loss": 1.4393420198808828,
+    "train_acc": 56.10442157266365,
+    "val_ce": 1.39688445713653,
+    "val_ppl": 4.042585478221686,
+    "val_acc": 57.653977695167285,
+    "seconds": 15.061948776245117
+   },
+   {
+    "epoch": 2,
+    "train_loss": 1.435298733247951,
+    "train_acc": 56.236706463565255,
+    "val_ce": 1.3970160467551986,
+    "val_ppl": 4.043117475505093,
+    "val_acc": 57.58985130111524,
+    "seconds": 14.929163694381714
+   },
+   {
+    "epoch": 3,
+    "train_loss": 1.4325952160628355,
+    "train_acc": 56.3014409221902,
+    "val_ce": 1.3964243082379764,
+    "val_ppl": 4.040725714883415,
+    "val_acc": 57.60650557620818,
+    "seconds": 14.29790210723877
+   },
+   {
+    "epoch": 4,
+    "train_loss": 1.429798184085059,
+    "train_acc": 56.392404281597365,
+    "val_ce": 1.3954023020010455,
+    "val_ppl": 4.036598177544795,
+    "val_acc": 57.59490706319703,
+    "seconds": 14.268077373504639
+   },
+   {
+    "epoch": 5,
+    "train_loss": 1.4273599060752746,
+    "train_acc": 56.44305887196377,
+    "val_ce": 1.3952575257028346,
+    "val_ppl": 4.036013816105149,
+    "val_acc": 57.65029739776951,
+    "seconds": 15.731594324111938
+   },
+   {
+    "epoch": 6,
+    "train_loss": 1.4250992726062541,
+    "train_acc": 56.5123219431865,
+    "val_ce": 1.3945035135375523,
+    "val_ppl": 4.032971759606488,
+    "val_acc": 57.73710037174721,
+    "seconds": 17.98145818710327
+   },
+   {
+    "epoch": 7,
+    "train_loss": 1.4226224593009023,
+    "train_acc": 56.57952243721696,
+    "val_ce": 1.394384355214626,
+    "val_ppl": 4.032491226085557,
+    "val_acc": 57.66527881040892,
+    "seconds": 19.102299213409424
+   },
+   {
+    "epoch": 8,
+    "train_loss": 1.4206959575917701,
+    "train_acc": 56.62168382050226,
+    "val_ce": 1.393014923617565,
+    "val_ppl": 4.026972784612159,
+    "val_acc": 57.72691449814126,
+    "seconds": 22.60463571548462
+   },
+   {
+    "epoch": 9,
+    "train_loss": 1.4184216776439906,
+    "train_acc": 56.67999176615891,
+    "val_ce": 1.392689847561861,
+    "val_ppl": 4.025663924933906,
+    "val_acc": 57.61996282527881,
+    "seconds": 20.23069429397583
+   },
+   {
+    "epoch": 10,
+    "train_loss": 1.4165879445470573,
+    "train_acc": 56.73973240016468,
+    "val_ce": 1.3927237949073537,
+    "val_ppl": 4.025800587857662,
+    "val_acc": 57.67304832713754,
+    "seconds": 18.056880474090576
+   },
+   {
+    "epoch": 11,
+    "train_loss": 1.4148915280781444,
+    "train_acc": 56.78284067517497,
+    "val_ce": 1.3921010128659386,
+    "val_ppl": 4.023294172105596,
+    "val_acc": 57.73828996282528,
+    "seconds": 17.2464861869812
+   },
+   {
+    "epoch": 12,
+    "train_loss": 1.4130363542133517,
+    "train_acc": 56.82360642239605,
+    "val_ce": 1.3914934551253195,
+    "val_ppl": 4.020850530990251,
+    "val_acc": 57.70992565055762,
+    "seconds": 16.897982120513916
+   },
+   {
+    "epoch": 13,
+    "train_loss": 1.4112256034169486,
+    "train_acc": 56.87820090572252,
+    "val_ce": 1.3913900491367042,
+    "val_ppl": 4.020434772462351,
+    "val_acc": 57.74189591078067,
+    "seconds": 17.085602045059204
+   },
+   {
+    "epoch": 14,
+    "train_loss": 1.409790431986919,
+    "train_acc": 56.91016879374228,
+    "val_ce": 1.3905567282070457,
+    "val_ppl": 4.017085855575195,
+    "val_acc": 57.85319702602231,
+    "seconds": 17.1163170337677
+   },
+   {
+    "epoch": 15,
+    "train_loss": 1.4080658430187434,
+    "train_acc": 56.94810209962948,
+    "val_ce": 1.3908791090954635,
+    "val_ppl": 4.018381096051336,
+    "val_acc": 57.83174721189591,
+    "seconds": 17.30059576034546
+   },
+   {
+    "epoch": 16,
+    "train_loss": 1.4067177634535626,
+    "train_acc": 56.98485796624125,
+    "val_ce": 1.3905271753020445,
+    "val_ppl": 4.016967140772716,
+    "val_acc": 57.86052044609666,
+    "seconds": 17.17669105529785
+   },
+   {
+    "epoch": 17,
+    "train_loss": 1.4052247575223569,
+    "train_acc": 57.026298888431455,
+    "val_ce": 1.3898503767389347,
+    "val_ppl": 4.014249382974809,
+    "val_acc": 57.94501858736059,
+    "seconds": 17.0791335105896
+   },
+   {
+    "epoch": 18,
+    "train_loss": 1.4038523092187447,
+    "train_acc": 57.063721696171264,
+    "val_ce": 1.3904594836380402,
+    "val_ppl": 4.016695234785695,
+    "val_acc": 57.977026022304834,
+    "seconds": 17.43402123451233
+   },
+   {
+    "epoch": 19,
+    "train_loss": 1.4026108438971603,
+    "train_acc": 57.09147385755455,
+    "val_ce": 1.3903047603791532,
+    "val_ppl": 4.016073806684943,
+    "val_acc": 57.95899628252788,
+    "seconds": 17.471935510635376
+   },
+   {
+    "epoch": 20,
+    "train_loss": 1.4011939104951032,
+    "train_acc": 57.1357719226019,
+    "val_ce": 1.3900568431074292,
+    "val_ppl": 4.015078276033468,
+    "val_acc": 57.96174721189591,
+    "seconds": 17.41770839691162
+   }
+  ],
+  "note": "CUDA RTX4060 Laptop GPU (torch 2.5.1+cu121), 20 epochs, dropout0.2, lr2e-4, wd1e-4, start from CPU round5 best; 17s/epoch vs ~700s CPU. Best epoch17, val_acc57.95%. Platform next-token accuracy 56.585284%, CE1.44022, PPL4.2216. A further GPU round2 dropout0.15/lr1e-4 reached valCE1.38816 but platform56.5786 slightly lower, so round6(gpu1) retained."
+ },
+ "rejected_larger_architecture": {
+  "embed_size": 128,
+  "hidden_size": 256,
+  "params": 419134,
+  "local_val_ce_at_best": 1.391480047993146,
+  "platform_status": "failed/student_error",
+  "note": "平台按固定LSTM结构strict加载，更大state_dict不被接受，未计分且未采用；仍保留固定结构。"
+ },
+ "weight_soup_sweep": {
+  "scores": {
+   "gpu1+gpu2 avg": 56.57859531772575,
+   "r5+gpu1 avg": 56.54515050167224,
+   "r5+gpu1+gpu2 avg": 56.57859531772575,
+   "r4+r5+gpu1+gpu2 avg": 56.54180602006689,
+   "r4+gpu1 avg": 56.5819397993311,
+   "weighted gpu1*2+gpu2": 56.57190635451505
+  },
+  "best_soup": 56.5819397993311,
+  "original_gpu1": 56.58528428093646,
+  "decision": "no soup beat original GPU1; keep original"
+ }
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# TensorBoard event files are generated at runtime; the exported metrics and
+# figures are kept in each problem's results/ directory.
+runs/
+events.out.tfevents*
+
+# Lightweight downloads and local experiment caches
+*.log
+*.tmp
+.cache/
+
+# BERT checkpoint is ~438 MB, above GitHub's 100 MB per-file limit. It is kept
+# only locally / uploaded to the course platform; the code and training logs
+# needed to regenerate it are tracked.
+solutions/B17_bert_finetuning/model.pt

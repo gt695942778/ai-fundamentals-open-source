@@ -1,0 +1,30 @@
+{
+ "config": {
+  "subset": 120000,
+  "epochs": 2,
+  "batch_size": 64,
+  "lr": 0.0002,
+  "threads": 4,
+  "seed": 42,
+  "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\packs\\B12\\results\\transformer_encoder.pth",
+  "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_v2"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.27841187307039894,
+   "train_acc": 91.02,
+   "test_acc": 90.7,
+   "seconds": 371.3939416408539
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.22111332622965177,
+   "train_acc": 92.78666666666666,
+   "test_acc": 93.0,
+   "seconds": 379.7171266078949
+  }
+ ],
+ "subset_size": 120000,
+ "vocab_size": 42254
+}

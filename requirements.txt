@@ -1,0 +1,12 @@
+# Tested locally with Python 3.12.14 and CPU-only wheels.
+# Torch / torchvision: install the CPU builds from
+#   https://download.pytorch.org/whl/cpu
+torch>=2.5.1
+torchvision>=0.20.1
+numpy>=1.26
+pandas>=1.5
+matplotlib>=3.6
+scipy>=1.11
+scikit-learn>=1.4
+pillow>=10
+tensorboard>=2.14

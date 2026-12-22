@@ -1,0 +1,35 @@
+{
+  "model": "DCGAN",
+  "generator_parameters": 1911681,
+  "discriminator_parameters": 138817,
+  "g_loss_per_epoch": [
+    1.063,
+    0.9205,
+    0.9217,
+    0.9099,
+    0.8886,
+    0.8761,
+    0.8647,
+    0.8513
+  ],
+  "d_loss_per_epoch": [
+    1.1343,
+    1.2294,
+    1.2447,
+    1.2664,
+    1.2822,
+    1.2947,
+    1.3037,
+    1.3146
+  ],
+  "d_loss_std": 0.0543,
+  "d_loss_range": 0.1803,
+  "ms_per_epoch": 249983.1,
+  "config": {
+    "epochs": 8,
+    "batch_size": 128,
+    "lr": 0.0002,
+    "noise_dim": 100,
+    "seed": 42
+  }
+}

@@ -1,0 +1,8 @@
+﻿metric,value
+test_accuracy,89.4
+parameters,109485316
+ms_per_sample,104.70606679999992
+epoch_1_loss,0.5361493023335934
+epoch_1_test_acc,86.0
+epoch_2_loss,0.22983665500581266
+epoch_2_test_acc,89.4

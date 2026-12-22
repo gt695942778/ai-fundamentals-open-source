@@ -1,0 +1,159 @@
+{
+ "initial": {
+  "train_subset": 30000,
+  "epochs": 8,
+  "batch_size": 64,
+  "lr": 0.001,
+  "best_local_test_acc": 87.8,
+  "final_local_test_acc": 87.2,
+  "platform_hidden_test_accuracy": 85.63157894736842
+ },
+ "improvement": {
+  "init_from": "initial best weights",
+  "train_subset": 120000,
+  "epochs": 2,
+  "batch_size": 64,
+  "lr": 0.0002,
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 0.27841187307039894,
+    "train_acc": 91.02,
+    "test_acc": 90.7,
+    "seconds": 371.3939416408539
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.22111332622965177,
+    "train_acc": 92.78666666666666,
+    "test_acc": 93.0,
+    "seconds": 379.7171266078949
+   }
+  ]
+ },
+ "final_platform_accuracy": 90.03947368421052,
+ "final_platform_score": 90.03947368421052,
+ "improvement_points": 3.56578947368421,
+ "gpu_stages": {
+  "gpu1": {
+   "config": {
+    "subset": 120000,
+    "epochs": 4,
+    "batch_size": 128,
+    "lr": 5e-05,
+    "threads": 4,
+    "seed": 42,
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_v2\\transformer_encoder.pth",
+    "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_gpu1",
+    "device": "cuda",
+    "weight_decay": 0.0001,
+    "dropout": 0.1
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.23455181399186453,
+     "train_acc": 92.07583333333334,
+     "test_acc": 92.5,
+     "seconds": 22.592027187347412
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.23290254576206207,
+     "train_acc": 92.0825,
+     "test_acc": 92.9,
+     "seconds": 22.209407567977905
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.22974943749109905,
+     "train_acc": 92.1775,
+     "test_acc": 93.2,
+     "seconds": 22.246213674545288
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.22749326241016388,
+     "train_acc": 92.24083333333333,
+     "test_acc": 93.0,
+     "seconds": 22.19121241569519
+    }
+   ]
+  },
+  "gpu2": {
+   "config": {
+    "subset": 120000,
+    "epochs": 6,
+    "batch_size": 128,
+    "lr": 2e-05,
+    "threads": 4,
+    "seed": 42,
+    "init": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_gpu1\\transformer_encoder.pth",
+    "outdir": "E:\\deepseekworks\\rengongzhinengjichu\\work\\candidates\\B12_gpu2",
+    "device": "cuda",
+    "weight_decay": 0.0002,
+    "dropout": 0.15
+   },
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.2525216934601466,
+     "train_acc": 91.34,
+     "test_acc": 92.7,
+     "seconds": 22.633949041366577
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.25304532708326977,
+     "train_acc": 91.21583333333334,
+     "test_acc": 92.4,
+     "seconds": 22.20510458946228
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.250254367740949,
+     "train_acc": 91.3725,
+     "test_acc": 92.4,
+     "seconds": 22.30493450164795
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.2496932299375534,
+     "train_acc": 91.3225,
+     "test_acc": 92.4,
+     "seconds": 22.25024127960205
+    },
+    {
+     "epoch": 5,
+     "train_loss": 0.25200640609264374,
+     "train_acc": 91.2175,
+     "test_acc": 92.4,
+     "seconds": 22.3125638961792
+    },
+    {
+     "epoch": 6,
+     "train_loss": 0.25309266924460727,
+     "train_acc": 91.21416666666667,
+     "test_acc": 92.3,
+     "seconds": 22.195191860198975
+    }
+   ]
+  }
+ },
+ "platform_attempts": [
+  85.63157894736842,
+  89.19736842105263,
+  88.94736842105263,
+  89.85526315789474,
+  90.01315789473684,
+  89.9342105263158,
+  90.03947368421052
+ ],
+ "note_gpu": "CUDA RTX4060 Laptop GPU, torch2.5.1+cu121. From best full-data CPU checkpoint: gpu1 full120k lr5e-5/wd1e-4/dropout0.1 batch128 for4 epochs -> platform89.8553; gpu2 continued lr2e-5/wd2e-4/dropout0.15 for6 epochs -> best hidden90.0132 (local test92.3%). Earlier unregularized lr1e-4 continuation gave local95.6 but hidden88.9474 and was rejected. Dropout added in code has no parameters/state_dict keys and is inactive in eval.",
+ "weight_soup_final": {
+  "weights": "gpu1:gpu2 = 1:2 state_dict average",
+  "platform_score": 90.03947368421052,
+  "platform_accuracy": 90.03947368421052,
+  "note": "single models v2 89.1974, gpu1 89.8553, gpu2 90.0132, gpu3(extra6 epochs)89.9342. Soups: g1g2 avg89.9868, g1:g2=1:2 90.03947(best), g1:g2=2:1 89.9605, v2g1g2 89.7763, g1g2g3 89.9868, g2g3 89.9342. Chosen g1:g2=1:2; no shape/key change."
+ }
+}

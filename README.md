@@ -2,7 +2,7 @@
 
 > 北京理工大学《人工智能基础》课程 —— 人工智能实战网站（rgznaq.com）基础题库全部 17 道题的开源实现
 >
-> 作者：课程项目贡献者（个人身份信息已隐去）
+> 作者：课程项目贡献者
 >
 > GitHub 仓库：https://github.com/gt695942778/ai-fundamentals-open-source
 
